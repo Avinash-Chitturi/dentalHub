@@ -1,0 +1,17 @@
+{
+  "name": "dental",
+  "version": "1.0.0",
+  "description": "A fully responsive dental clinic landing page built with pure HTML, CSS, and JavaScript. **No packages or build tools required.**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "live-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
